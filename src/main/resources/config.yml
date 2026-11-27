@@ -1,0 +1,21 @@
+# Portal her 'interval-hours' saatte bir acilir (kapandiktan sonra bu kadar beklenir)
+interval-hours: 6
+# Portal acildiktan sonra kac dakika aktif kalir
+duration-minutes: 15
+
+# false: sunucu kapaliyken gecen sure sayilmaz, kalan sure kaldigi yerden devam eder.
+# true : sunucu kapaliyken gecen gercek sure de zamanlayiciya islenir.
+count-offline-time: false
+
+# Ana dunya portalinin kurulacagi dunya (komutu oyuncu Farlands disinda bir
+# dunyada kullaniyorsa o dunya kullanilir).
+main-world: world
+
+farlands-world:
+  # Geri donus portalinin bulundugu dunya (portal ayni koordinatlara kurulur)
+  name: farlands
+  # Dunya yuklu degilse otomatik olusturulsun mu?
+  create-if-missing: true
+
+# Portali kapanista duyur (varsayilan kapali)
+announce-close: false
