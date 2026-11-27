@@ -1,0 +1,18 @@
+name: FarlandsPortal
+main: com.farlands.portal.FarlandsPortalPlugin
+version: 1.0.0
+api-version: '1.21'
+description: Otomatik acilip kapanan Farlands portal sistemi
+commands:
+  farlands:
+    description: Farlands yonetici komutu
+    usage: /farlands adminpanel <x> <y> <z>
+    permission: farlands.admin
+    permission-message: "§cBu komutu kullanma yetkin yok."
+permissions:
+  farlands.admin:
+    description: Portal konumunu ayarlama ve yonetme
+    default: op
+  farlands.use:
+    description: Portali kullanarak isinlanma
+    default: true
